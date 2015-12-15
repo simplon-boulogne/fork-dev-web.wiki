@@ -38,7 +38,7 @@ Définir le contexte (2d ou 3d) sert à expliciter quel contexte de dessin nou
 Exemple
 
 `<script type="text/javascript">  
-  var c = document.getElementById("mon_canvas");  
+  var c = document.getElementById("mon_canvas");  /n
   var ctx = c.getContext("2d");
   // Le reste du script ici...
 </script>`
